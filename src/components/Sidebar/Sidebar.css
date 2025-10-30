@@ -1,0 +1,45 @@
+.sidebar {
+  width: 220px;
+  background-color: #181824;
+  height: calc(100vh - 60px);
+  position: fixed;
+  float: left;
+  color: white;
+  display: flex;
+}
+.sidebar ul {
+  margin-top: 20px;
+  padding: 0;
+  width: 250px;
+}
+.sidebar li {
+  cursor: pointer;
+  color: #f4f4f4;
+  text-decoration: none;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;       
+  gap: 15px;                 
+  padding: 0.625rem 1rem;
+  color: #ffffff;
+  text-decoration: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  font-size: 15px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  font-family: 'Lucida Sans', 'Lucida Grande', Verdana, sans-serif;
+}
+.menu-icon {
+  font-size: 20px;
+  color: #bdbdbd;
+}
+.menu-icon:hover{
+color: #38ce3c;
+}
+.nav-item:hover {
+  background-color: #000000;
+  color: #38ce3c;          
+}
+

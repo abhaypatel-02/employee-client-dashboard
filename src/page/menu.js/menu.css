@@ -1,0 +1,163 @@
+/*  Dashboard Page */
+.dashboard {
+  flex: 1;
+  padding: 30px;
+ margin-left: 220px;
+  background: #ffffff;
+  color: #0f1724; 
+  min-height: calc(90vh - 60px);
+}
+.dashboard h1 {
+  margin: 0 0 35px 0;
+  font-size: 24px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.stats-row {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+.card {
+  background: #181824;
+  color: #ffffff;
+  padding: 18px;
+  border-radius: 10px;
+  flex: 1;
+  min-width: 0;
+  box-shadow: 0 4px 12px rgba(2,6,23,0.35);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.card h3 {
+  margin: 0 0 10px 0;
+  font-size: 13px;
+  font-weight: 600;
+
+  color: #bdbdbd;
+  letter-spacing: 0.6px;
+}
+.card .value {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(2,6,23,0.45);
+}
+.recent {
+  background: #ffffff;
+  padding: 48px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 6px 18px rgba(15,23,36,0.06);
+  color: #0f1724;
+}
+.recent h2 {
+  margin: 0 0 12px 0;
+  font-size: 16px;
+  color: #0f1724;
+}
+.recent-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}   
+.recent-list li {
+  padding: 10px 6px;
+  border-bottom: 1px dashed #e6e9ef;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  font-size: 14px;
+  color: #25304b;
+}
+.recent-list li:last-child { border-bottom: none; }
+.recent-list .icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: #f1f5f9;
+  color: #0f1724;
+  font-size: 16px;
+}
+
+/* Contact Form Styling */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.contact-form label {
+  font-weight: 600;
+  font-size: 14px;
+  color: #0f1724;
+}
+.contact-form input,
+.contact-form textarea {
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  width: 100%;
+}
+.contact-form button {
+  padding: 10px 16px;
+  border-radius: 6px;
+  border: none;
+  background-color: #38ce3c;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+.contact-form button:hover {
+  background-color: #2fa32f;
+  
+}
+/* Recent list adjustments */
+.recent-list li span.icon {
+  background-color: #f1f5f9;
+  color: #0f1724;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  font-size: 16px;
+}
+/* Active sidebar link */
+.nav-item.active {
+  background-color: #000000;
+  color: #38ce3c;  
+}        
+.nav-item.active .menu-icon {
+  color: #38ce3c;          
+}
+
+.add-btn {
+  background: #38ce3c;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.add-btn:hover {
+  background: #2ea82a;
+}
+
+
+
+
+
+
+
+

@@ -1,0 +1,158 @@
+.service-page {
+    position: absolute;
+    top: 60px;
+    /* header ke neeche */
+    left: 220px;
+    /* sidebar ke baad start ho */
+    right: 0;
+    bottom: 0;
+    overflow-y: auto;
+    /* sirf content scroll ho */
+    padding: 30px;
+    background: #f5f7fb;
+    min-height: calc(100vh - 60px);
+    box-sizing: border-box;
+}
+.service-page h2 {
+  margin-top: 0px;
+  margin-bottom: 0px;
+  color: #181824;
+}
+.service-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+    font-size: 18px;
+}
+
+.service-table {
+    width: 40%;
+      border-collapse: collapse;
+  background: #fff;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.service-table th,
+.service-table td {
+
+    padding: 1px 12px;
+    border-bottom: 1px solid #e5e5e5;
+    text-align: left;
+}
+
+.service-table th {
+    padding: 10px ;
+    background: #181824;
+    color: #fff;
+}
+
+.service-table tr:hover {
+    background: #f1f1f1;
+}
+
+.add-btn {
+    background: #38ce3c;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 500;
+}
+.add-btn:hover {
+    background: #2da92f;
+}
+.add-service-page {
+    position: absolute;
+    top: 60px;
+    left: 220px;
+    right: 0;
+    bottom: 0;
+    padding: 30px;
+    background: #f5f7fb;
+}
+.add-service-page h2{
+    margin-top: 0px;
+    margin-bottom: 20px;
+}
+.add-service-form {
+   
+    border-radius: 8px;
+    width: 400px;
+}
+.form-group {
+    display: flex;
+    flex-direction: column;
+    
+}
+.form-group label {
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.form-group input {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.button-row {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.save-btn {
+    background: #38ce3c;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.save-btn:hover {
+    background: #2da92f;
+}
+
+.cancel-btn {
+    background: #c90303;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.cancel-btn:hover {
+    background: #a10101;
+}.edit-btn,
+.delete-btn,
+.save-btn {
+  background: none;
+  border: none;
+  font-size: 18px;
+  margin-right: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.edit-btn {
+  color: #38ce3c;
+}
+.delete-btn {
+  color: #c90303;
+}
+.save-btn {
+  color: #007bff;
+}
+.edit-btn:hover {
+  transform: scale(1.1);
+}
+.delete-btn:hover {
+  transform: scale(1.1);
+  color: #ff0000;
+}
+
+

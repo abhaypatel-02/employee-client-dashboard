@@ -1,0 +1,20 @@
+/* === Global Fix === */
+
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-content {
+  display: flex;
+  flex: 1;
+}
+.main-content > aside {
+  width: 220px;
+}
+
+.main-content > main {
+  flex: 1;
+  padding: 20px;
+}
